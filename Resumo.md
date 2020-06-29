@@ -1,6 +1,0 @@
-# Dispositivo de Máscaras Faciais: Liberação automática de máscaras
-### Felipe Imbimbo, Jefferson Garcia, Wilian Franca Costa
-
-_**Abstract.**_ Based on global health difficulties, the following article proposes a project with the objective of creating an automatic delivery device for individual face masks. The device would work with the use of an ESP8266 ESP-12F plate and a light sensor where, once the light block is identified, the dispenser is opened and a face mask is released, thus solving the problem of contact and contamination by touch .
-
-_**Resumo.**_ Tomando como base as dificuldades sanitárias mundiais, o artigo a seguir propõe um projeto com o objetivo de criar um dispositivo automático de entrega de máscara individual de rosto. O dispositivo funcionaria com a utilização de uma placa ESP8266 ESP-12F e um sensor de luminosidade onde uma vez identificado o bloqueio da luz, abre-se o dispensador e é liberado uma máscara de rosto, solucionando assim o problema de contatos e contaminação por toque.
