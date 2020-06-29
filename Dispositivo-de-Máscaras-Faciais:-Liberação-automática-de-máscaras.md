@@ -1,0 +1,4 @@
+Pensando no atual cenário da humanidade, com a pandemia do Covid-19 e as conhecidas formas de prevenção, visamos ajudar a retomada das atividades com segurança, esse projeto tem como objetivo desenvolver um distribuidor (dispenser) de máscaras faciais que opera por um sensor de movimentos, sem qualquer contato com a máquina e sem que ninguém entre em contato com as máscaras. Ao identificar movimento, o distribuidor irá fornecer uma unidade da
+máscara, e só irá expor outra ao ambiente ao notar movimento de mais um usuário.
+
+O dispenser de máscara usará um servo-motor MG90S com hélice e um sensor de luminosidade LDR para criar um sistema que libera automaticamente uma máscara de rosto sem tocar em nenhum botão. Basta se aproximar à frente do sensor de luminosidade e receber a máscara para uso pessoal. Com o protocolo MQTT, assim que acabar as máscaras no dispenser, é enviado um comando informando para reabastecer o dispenser com novas máscaras.
